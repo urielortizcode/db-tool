@@ -1,0 +1,16 @@
+# Secrets — never commit
+.env
+
+# Query logs (may contain sensitive data). Comment out to keep them in git.
+queries/*.md
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Queries
+queries/*.md
